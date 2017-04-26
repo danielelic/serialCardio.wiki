@@ -25,17 +25,17 @@ pip2.7.exe install "numpy-1.10.4+mkl-cp27-none-win32.whl"
 ```
 per installare la libreria Numpy.
 
-Ovviamente è necessario digitare il corretto nome del file scaricato se questo diferisce per versione e sistema operativi da quello sopra indicato.
+Ovviamente è necessario digitare il corretto nome del file scaricato se questo differisce per versione e sistema operativo da quello sopra indicato.
 
 ### Settaggio delle variabili d'ambiente
-Affinchè il Prompt dei comandi riconosca il comando "python" è necessario riconfigurare Windows modificando le variabili d'ambiente seguendo i passaggi successivi:
+Affinché il Prompt dei comandi riconosca il comando "python" è necessario riconfigurare Windows modificando le variabili d'ambiente seguendo i passaggi successivi:
   - Accedere al percorso Pannello di controllo->Sistema->Impostazioni di sistema avanzate;
   - Cliccare il tasto "Variabili d'ambiente"
   - Selezionare dalla finestra "Variabili di Sistema" la variabile "Path" e premere il tasto "Modifica";
   - Nella nuova schermata aggiungere al path già presente il percorso della directory di Python appena installata preceduto da punto e virgola (nel nostro caso ;C:\Python27\Scripts) e quindi premere "ok" su tutte le finestre.
 
 ### Acquisizione dei dati dal cardiomonitor
-Per prima cosa è necessario controllare su quale porta del PC viene letta la seriale andando su 'Gestione computer' -> 'Porte (COM e LPT)'
+Per prima cosa è necessario controllare su quale porta del PC viene letta la seriale andando su 'Gestione computer'->'Porte (COM e LPT)'
 ![Gestione computer](https://image.ibb.co/h8nzqk/Gestione_Computer.png)
 e correggere la stringa:
 ```sh
