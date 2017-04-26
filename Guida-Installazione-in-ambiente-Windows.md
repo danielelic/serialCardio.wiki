@@ -30,7 +30,7 @@ Ovviamente è necessario digitare il corretto nome del file scaricato se questo 
 ### Acquisizione dei dati dal cardiomonitor
 Per prima cosa è necessario controllare su quale porta del PC viene letta la seriale andando su Gestione computer->Gestione dispositivi->Porte (COM e LPT)
 ![Gestione computer](https://image.ibb.co/h8nzqk/Gestione_Computer.png)
-e correggere la stringa:
+e correggere la seguente stringa del file serialCardio.py:
 ```sh
 strPort = '/dev/ttyUSB0'
 ```
@@ -42,7 +42,7 @@ strPort = 'COMX'
 Se la seriale presenta un triangolo giallo (Windows 8.1 e Windows 10) per poterla utilizzare sarà necessario installare una versione precedente del driver prolific (versione 3.3.2.105) scaricabile da [questa pagina].
 Una volta installato il driver andare su Gestione computer->Gestione dispositivi->Porte (COM e LPT), cliccare col destro su Prolific USB-to-Serial Comm Port(COMX) e selezionare 'Aggiornamento software driver'. Selezionare, quindi, 'Cerca il software driver nel computer', 'Scegli manualmente da un elenco di driver di dispositivi nel computer', selezionare 'Prolific USB-to_Serial Comm Port version 3.3.2.105 model [10/27/2008]' dalla lista e cliccare su 'Avanti'.
 
-Infine per il corretto funzionamento della seriale sarà necessario installare pyserial da terminale digitando dal Prompt dei comandi:
+Infine, sarà necessario installare pyserial da terminale digitando dal Prompt dei comandi:
 ```sh
 cd C:\Python27\Scripts
 pip2.7.exe install "pyserial"
