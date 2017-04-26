@@ -13,7 +13,7 @@ Prima di installare la libreria Numpy è necessario assicurarsi di avere all'int
  
 Tali file dovrebbero essere automaticamente installati con l'installazione di Python, ma in caso contrario vanno installati.
 
-A questo punto è possibile scaricare la versione della libreria Numpy per ambiente Windows compatibile col proprio sistema da [questo sito]. Il file così scaricato, che avrà un nome simile a "numpy-1.10.4+mkl-cp27-none-win32.whl", deve essere copiato nella directory Scripts di Python (C:\Python27\Scripts).
+A questo punto è possibile scaricare la versione della libreria Numpy per ambiente Windows compatibile col proprio sistema da [questo sito]. Il file così scaricato, che avrà un nome simile a "numpy-1.11.3+mkl-cp27-cp27m-win_amd64.whl", deve essere copiato nella directory Scripts di Python (C:\Python27\Scripts).
 
 Aprire il Prompt dei comandi e tramite l'istruzione cd accedere nella directory Scripts di Python:
 ```sh
@@ -51,6 +51,5 @@ python serialCardio.py
 ```
 
    [sito di Python]: <http://www.python.it/>
-   [sito]: <http://structure.io/openni>
    [questo sito]: <http://www.lfd.uci.edu/~gohlke/pythonlibs/>
    
